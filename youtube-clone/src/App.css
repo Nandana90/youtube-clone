@@ -1,0 +1,170 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0f0f0f;
+    color:white;
+}
+
+a{
+    text-decoration:none;
+    color:white;
+}
+
+.navbar{
+    height:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    background:#202020;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.yt-icon{
+    color:red;
+    font-size:35px;
+}
+
+.search-box{
+    display:flex;
+    width:45%;
+}
+
+.search-box input{
+    flex:1;
+    padding:10px;
+    border:none;
+    background:#121212;
+    color:white;
+}
+
+.search-box button{
+    width:60px;
+    border:none;
+    background:#303030;
+    color:white;
+}
+
+.profile{
+    font-size:35px;
+}
+
+.layout{
+    display:flex;
+}
+
+.sidebar{
+    width:220px;
+    background:#181818;
+    min-height:100vh;
+    padding:20px 0;
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:15px 25px;
+    cursor:pointer;
+}
+
+.menu:hover{
+    background:#303030;
+}
+
+.active{
+    background:#303030;
+}
+
+.videos{
+    flex:1;
+    padding:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+    gap:25px;
+}
+
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.04);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.info{
+    display:flex;
+    gap:15px;
+    margin-top:10px;
+}
+
+.channel-icon{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#3b82f6;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+
+.info h4{
+    margin:0;
+    font-size:16px;
+}
+
+.info p{
+    color:#aaa;
+    margin-top:6px;
+}
+
+.player-page{
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.player-page iframe{
+    width:90%;
+    height:600px;
+    border:none;
+    border-radius:10px;
+}
+
+@media(max-width:768px){
+
+.sidebar{
+display:none;
+}
+
+.search-box{
+width:60%;
+}
+
+.videos{
+grid-template-columns:1fr;
+}
+
+.player-page iframe{
+height:300px;
+}
+
+}
+.menu.active {
+  background: #303030;
+  border-left: 4px solid red;
+  color: white;
+}
